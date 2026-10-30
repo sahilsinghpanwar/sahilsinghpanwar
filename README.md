@@ -2,7 +2,7 @@
 ## Hi👋, I'm Sahil Panwar                 
 
 
-Currently building scanlyfix application for developers/vibecoders🎧...... ([https://scanlyfix.com](https://www.scanlyfix.com/))
+Currently building scanlyfix for developers/vibecoders🎧...... ([https://scanlyfix.com](https://www.scanlyfix.com/))
 
 
 ## 🕸️ Connect With Me
