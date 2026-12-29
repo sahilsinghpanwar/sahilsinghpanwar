@@ -6,7 +6,7 @@
 
 <div align="center">
 
-### 🕸️ Currently building [**ScanlyFix**](https://www.scanlyfix.com/), made for developers & vibecoders 🎧
+### Currently building [**ScanlyFix**](https://www.scanlyfix.com/), made for developers & vibecoders 🎧
 
 </div>
 
