@@ -1,6 +1,4 @@
-<div align="center">
-<img src="./spider-banner.svg" width="100%" alt="Sahil Panwar, Full Stack Developer" />
-</div>
+## Hi👋, I'm Sahil Panwar  
 
 <br /><br />
 
