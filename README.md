@@ -3,7 +3,21 @@
 </div>
 
 
-Currently building scanlyfix for developers/vibecoders🎧...... ([https://scanlyfix.com](https://www.scanlyfix.com/))
+<div align="center">
+
+### 🕸️ Currently Building
+
+## ⚡ [ScanlyFix](https://www.scanlyfix.com/) ⚡
+
+*Made for developers & vibecoders* 🎧
+
+![Developers](https://img.shields.io/badge/Developers-000000?style=for-the-badge&logo=github&logoColor=white)
+![Vibecoders](https://img.shields.io/badge/Vibecoders-000000?style=for-the-badge&logo=spotify&logoColor=white)
+![In Progress](https://img.shields.io/badge/In_Progress-000000?style=for-the-badge&logo=git&logoColor=white)
+
+[![Visit ScanlyFix](https://img.shields.io/badge/Visit_ScanlyFix_↗-ffffff?style=for-the-badge&logo=googlechrome&logoColor=black)](https://www.scanlyfix.com/)
+
+</div>
 
 <div align="center">🕸️ ─────────── 🕷️ ─────────── 🕸️</div>
 
