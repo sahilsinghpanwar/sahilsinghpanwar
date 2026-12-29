@@ -1,37 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="1100" height="320">
-<style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif;text-anchor:middle}.d{animation:d 5s ease-in-out infinite}@keyframes d{50%{transform:translateY(28px)}}@media (prefers-reduced-motion:reduce){.d{animation:none}}</style>
-<clipPath id="c"><rect width="1100" height="320" rx="24"/></clipPath>
-<g clip-path="url(#c)">
-<rect width="1100" height="320" fill="#000000"/>
 
-<!-- Jaale -->
-<path fill="none" stroke="#ffffff" opacity=".28" d="M0 0L270 0M0 0L261 70M0 0L234 135M0 0L191 191M0 0L135 234M0 0L70 261M0 0L0 270M40 0Q34 4 39 10M39 10Q32 13 35 20M35 20Q27 21 28 28M28 28Q21 27 20 35M20 35Q13 32 10 39M10 39Q4 34 0 40M78 0Q67 9 75 20M75 20Q62 26 68 39M68 39Q53 41 55 55M55 55Q41 53 39 68M39 68Q26 62 20 75M20 75Q9 67 0 78M116 0Q99 13 112 30M112 30Q92 38 100 58M100 58Q79 61 82 82M82 82Q61 79 58 100M58 100Q38 92 30 112M30 112Q13 99 0 116M154 0Q131 17 149 40M149 40Q122 51 133 77M133 77Q105 81 109 109M109 109Q81 105 77 133M77 133Q51 122 40 149M40 149Q17 131 0 154M192 0Q164 22 185 50M185 50Q153 63 166 96M166 96Q131 101 136 136M136 136Q101 131 96 166M96 166Q63 153 50 185M50 185Q22 164 0 192M230 0Q196 26 222 60M222 60Q183 76 199 115M199 115Q157 120 163 163M163 163Q120 157 115 199M115 199Q76 183 60 222M60 222Q26 196 0 230M268 0Q229 30 259 69M259 69Q213 88 232 134M232 134Q183 140 190 190M190 190Q140 183 134 232M134 232Q88 213 69 259M69 259Q30 229 0 268"/>
-<path fill="none" stroke="#ffffff" opacity=".28" d="M1100 320L870 320M1100 320L878 260M1100 320L901 205M1100 320L937 157M1100 320L985 121M1100 320L1040 98M1100 320L1100 90M1060 320Q1066 316 1061 310M1061 310Q1068 307 1065 300M1065 300Q1073 299 1072 292M1072 292Q1079 293 1080 285M1080 285Q1087 288 1090 281M1090 281Q1096 286 1100 280M1022 320Q1033 311 1025 300M1025 300Q1038 294 1032 281M1032 281Q1047 279 1045 265M1045 265Q1059 267 1061 252M1061 252Q1074 258 1080 245M1080 245Q1091 253 1100 242M984 320Q1001 307 988 290M988 290Q1008 282 1000 262M1000 262Q1021 259 1018 238M1018 238Q1039 241 1042 220M1042 220Q1062 228 1070 208M1070 208Q1087 221 1100 204M946 320Q969 303 951 280M951 280Q978 269 967 243M967 243Q995 239 991 211M991 211Q1019 215 1023 187M1023 187Q1049 198 1060 171M1060 171Q1083 189 1100 166M908 320Q936 298 915 270M915 270Q947 257 934 224M934 224Q969 219 964 184M964 184Q999 189 1004 154M1004 154Q1037 167 1050 135M1050 135Q1078 156 1100 128"/>
+## Hi👋, I'm Sahil Panwar                 
 
-<!-- Tech stack -->
-<g font-size="18" fill="#fff" opacity=".25">
-<text x="330" y="55">React</text>
-<text x="760" y="65">Node.js</text>
-<text x="160" y="270">TypeScript</text>
-<text x="420" y="278">Python</text>
-<text x="690" y="272">MongoDB</text>
-<text x="1000" y="150">Docker</text>
-</g>
 
-<!-- Makdi -->
-<g transform="translate(930 0)"><g class="d">
-<path d="M0 -40V92" stroke="#ffffff"/>
-<g stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round">
-<path d="M0 108L20 82L34 96M0 108L27 98L44 106M0 108L27 116L42 136M0 108L20 130L30 156"/>
-<path d="M0 108L-20 82L-34 96M0 108L-27 98L-44 106M0 108L-27 116L-42 136M0 108L-20 130L-30 156"/>
-</g>
-<circle cy="115" r="17" fill="#ffffff"/>
-<circle cy="94" r="10" fill="#ffffff"/>
-<circle cx="-4" cy="91" r="2" fill="#000"/>
-<circle cx="4" cy="91" r="2" fill="#000"/>
-</g></g>
+Currently building scanlyfix for developers/vibecoders🎧...... ([https://scanlyfix.com](https://www.scanlyfix.com/))
 
-<text x="550" y="163" font-size="54" font-weight="700" fill="#fff">YOUR NAME</text>
-<text x="550" y="203" font-size="22" fill="#ffffff">Full Stack Developer</text>
-</g>
-</svg>
+
+## 🕸️ Connect With Me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://sahil-developer.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahil-singh-panwar-3870112a7)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahilpanwar0211@gmail.com)
+
+
