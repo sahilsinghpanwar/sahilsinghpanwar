@@ -10,9 +10,8 @@
 </div>
 
 
-<br /><br />
 
-## 🕸️ Connect With Me
+## Connect With Me
 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://sahil-developer.vercel.app)
