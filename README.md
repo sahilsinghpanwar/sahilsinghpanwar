@@ -4,7 +4,7 @@
 
 <br /><br />
 
-<div align="center">
+<div>
 
 ### Currently building [**ScanlyFix**](https://www.scanlyfix.com/), made for developers & vibecoders 🎧
 
